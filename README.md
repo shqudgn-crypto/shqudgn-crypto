@@ -1,19 +1,19 @@
 <!-- ============ HEADER : 차고 문이 열립니다 ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,60:3a0000,100:E10600&height=230&section=header&text=Byeonghu's%20Garage&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Data-Driven%20%C2%B7%20Predictive%20Maintenance&descSize=18&descAlignY=60&animation=fadeIn" />
+  <img src="assets/header.svg" width="100%" alt="Byeonghu's Garage" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=900&color=E10600&center=true&vCenter=true&width=640&lines=%F0%9F%94%91+Starting+engine...;%F0%9F%93%A1+Loading+sensor+data...;%F0%9F%94%A7+Predicting+failures+before+they+happen;%F0%9F%8F%81+Full+throttle+on+Data+Analysis" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=900&color=FFFFFF&background=0B0B0B&center=true&vCenter=true&width=640&lines=%F0%9F%94%91+Starting+engine...;%F0%9F%93%A1+Loading+sensor+data...;%F0%9F%94%A7+Predicting+failures+before+they+happen;%F0%9F%8F%81+Full+throttle+on+Data+Analysis" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-DRIVING-E10600?style=for-the-badge&logo=speedtest&logoColor=white" />
+  <img src="https://img.shields.io/badge/STATUS-DRIVING-000000?style=for-the-badge&logo=speedtest&logoColor=white" />
   <img src="https://img.shields.io/badge/GEAR-DATA%20ANALYSIS-111111?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src="https://komarev.com/ghpvc/?username=shqudgn-crypto&label=VISITORS&color=E10600&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=shqudgn-crypto&label=VISITORS&color=000000&style=for-the-badge" />
 </p>
 
----
+<p align="center"><img src="assets/checker.svg" width="100%" /></p>
 
 ## 🏎️ Driver Profile
 
@@ -80,9 +80,9 @@ flowchart LR
     F --> G[🏁 종합 실습<br/>제조 데이터 분석]
     G -.-> H([🚀 NEXT<br/>고장 예측 AI])
 
-    style A fill:#111111,color:#ffffff,stroke:#E10600
-    style G fill:#E10600,color:#ffffff,stroke:#111111
-    style H fill:#ffffff,color:#E10600,stroke:#E10600,stroke-dasharray: 5 5
+    style A fill:#000000,color:#ffffff,stroke:#000000
+    style G fill:#ffffff,color:#000000,stroke:#000000,stroke-width:3px
+    style H fill:#ffffff,color:#000000,stroke:#000000,stroke-dasharray: 5 5
 ```
 
 <br/>
@@ -91,13 +91,13 @@ flowchart LR
 
 <p align="center">
   <a href="https://github.com/shqudgn-crypto/car-fuel-efficiency-analysis">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=car-fuel-efficiency-analysis&bg_color=0d1117&title_color=E10600&icon_color=E10600&text_color=c9d1d9&border_color=E10600" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=car-fuel-efficiency-analysis&bg_color=0d1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF" />
   </a>
   <a href="https://github.com/shqudgn-crypto/data_byeonghu">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=data_byeonghu&bg_color=0d1117&title_color=E10600&icon_color=E10600&text_color=c9d1d9&border_color=E10600" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=data_byeonghu&bg_color=0d1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF" />
   </a>
   <a href="https://github.com/shqudgn-crypto/KNA_smart_maintenance_4th">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=KNA_smart_maintenance_4th&bg_color=0d1117&title_color=E10600&icon_color=E10600&text_color=c9d1d9&border_color=E10600" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=KNA_smart_maintenance_4th&bg_color=0d1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF" />
   </a>
 </p>
 
@@ -113,12 +113,12 @@ flowchart LR
 ## 🏁 Lap Record <sub>— 주행 기록</sub>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shqudgn-crypto&show_icons=true&bg_color=0d1117&title_color=E10600&icon_color=E10600&text_color=c9d1d9&border_color=E10600&hide_rank=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shqudgn-crypto&layout=compact&bg_color=0d1117&title_color=E10600&text_color=c9d1d9&border_color=E10600" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shqudgn-crypto&show_icons=true&bg_color=0d1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF&hide_rank=false" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shqudgn-crypto&layout=compact&bg_color=0d1117&title_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shqudgn-crypto&background=0d1117&border=E10600&ring=E10600&fire=E10600&currStreakLabel=E10600&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
+  <img src="https://streak-stats.demolab.com?user=shqudgn-crypto&background=0d1117&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
 </p>
 
 <br/>
@@ -133,7 +133,7 @@ flowchart LR
 [CHECK 05]  상관은 인과가 아니다                    corr ≠ cause
 ```
 
----
+<p align="center"><img src="assets/checker.svg" width="100%" /></p>
 
 <p align="center">
   <b>🔑 시동은 걸렸습니다. 이제 속도를 올릴 차례.</b><br/>
@@ -141,5 +141,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E10600,40:3a0000,100:111111&height=120&section=footer" />
+  <img src="assets/checker.svg" width="100%" />
 </p>
