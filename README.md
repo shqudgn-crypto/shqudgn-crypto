@@ -91,13 +91,13 @@ flowchart LR
 
 <p align="center">
   <a href="https://github.com/shqudgn-crypto/car-fuel-efficiency-analysis">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=car-fuel-efficiency-analysis&bg_color=0d1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF" />
+    <img src="assets/pin-car-fuel-efficiency-analysis.svg" />
   </a>
   <a href="https://github.com/shqudgn-crypto/data_byeonghu">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=data_byeonghu&bg_color=0d1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF" />
+    <img src="assets/pin-data_byeonghu.svg" />
   </a>
   <a href="https://github.com/shqudgn-crypto/KNA_smart_maintenance_4th">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shqudgn-crypto&repo=KNA_smart_maintenance_4th&bg_color=0d1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF" />
+    <img src="assets/pin-KNA_smart_maintenance_4th.svg" />
   </a>
 </p>
 
@@ -113,8 +113,8 @@ flowchart LR
 ## 🏁 Lap Record <sub>— 주행 기록</sub>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shqudgn-crypto&show_icons=true&bg_color=0d1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF&hide_rank=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shqudgn-crypto&layout=compact&bg_color=0d1117&title_color=FFFFFF&text_color=c9d1d9&border_color=FFFFFF" />
+  <img src="assets/stats.svg" />
+  <img src="assets/langs.svg" />
 </p>
 
 <p align="center">
